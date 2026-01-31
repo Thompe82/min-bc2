@@ -1,0 +1,6 @@
+id: min-bc2
+name: Min BC2 Nod
+description: Min egen Bitcoin II-nod
+version: 1.0.0
+services:
+  - bc2-node
